@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "wathe_blood",
+  "version": "1.1.6",
+  "name": "Wathe Blood",
+  "description": "Adds blood effects to Wathe",
+  "authors": ["Milza"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/wathe_blood/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "wathe_blood.WatheBloodClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": "*",
+    "fabric-api": "*",
+    "minecraft": "1.21.1",
+    "java": ">=21"
+  }
+}

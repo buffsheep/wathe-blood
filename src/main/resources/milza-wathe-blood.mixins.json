@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "wathe_blood.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "GameFunctionsMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
